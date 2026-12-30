@@ -1,0 +1,22 @@
+[package]
+name = "pdfz-region"
+description = "Save an area of a page as a new one-page PDF with everything outside the area removed from the file"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+pdfz-annot = { workspace = true }
+pdfz-content = { workspace = true }
+pdfz-cos = { workspace = true }
+pdfz-edit = { workspace = true }
+pdfz-model = { workspace = true }
+pdfz-organize = { workspace = true }
+pdfz-redact = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+pdfz-testkit = { workspace = true }
